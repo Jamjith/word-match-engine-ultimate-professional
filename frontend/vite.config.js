@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  base: '/word-match-engine-ultimate-professional/',
   esbuild: {
     jsxFactory: 'React.createElement',
     jsxFragment: 'React.Fragment',
